@@ -1,0 +1,6 @@
+# Báo cáo chứa IP, tên Wi-Fi/Bluetooth và đường dẫn thư mục — không commit
+mac-health-report.html
+History/
+__pycache__/
+*.pyc
+.DS_Store
